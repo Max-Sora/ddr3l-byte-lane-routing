@@ -1,0 +1,29 @@
+{
+  "source":"TI SPRS717L §7.7.2.3, Tables 7-62 through 7-69, pp.175–188",
+  "units":"mm",
+  "rate_MTps":800,
+  "byte":{"nets":["DQ0","DQ1","DQ2","DQ3","DQ4","DQ5","DQ6","DQ7","DM","DQS_P","DQS_N"],
+    "reference":"U1 ZCZ ball center to U2 x8 ball center. Use worse leg of DQS for each datum.",
+    "table":"7-69 incl. notes 2–11, DM in 7-67",
+    "dq_group_mil":25,"dqs_pair_mil":5,"dq_dqs_mil":25,
+    "nominal_max":"DQLM0, longest rectilinear endpoint separation in byte 0",
+    "same_group_pitch_w":3,"other_pitch_w":4,"minimum_spacing_exception_mil":1250,
+    "termination":"internal ODT only, no external termination. Mode register setting UNKNOWN"
+  },
+  "clock_address_command":{
+    "nets":"DDR_CK, DDR_CKn, A0–A14, BA0–BA2, CSn0, CASn, RASn, WEn, CKE, ODT. A15 not used by this density.",
+    "table":"7-68 and §7.7.2.3.4.1 two same-side loads, Fig.7-52 through 55",
+    "reference":"Controller to branch to each receiver and termination, per figure segment. Not the copper sum",
+    "A1_A2_max_mil":2500,"A1_A2_skew_mil":25,"A3_max_mil":660,"A3_same_side_skew_mil":125,
+    "AS_max_mil":100,"AS_skew_mil":25,"AS_CK_leg_max_mil":70,"AS_CK_pair_mil":5,
+    "AT_typ_mil":500,"AT_CA_skew_recommended_mil":100,"AT_CK_skew_mil":5,
+    "nominal":"CACLM +/-50 mil. CACLM = longest CK/CA Manhattan +300 mil",
+    "termination":"Rcp=Zo +/-1 ohm, Rtt=Zo +/-5 ohms, no source termination, VTT, see TI figures",
+    "whole_CK_pair_mil":"UNKNOWN","reset_skew":"UNKNOWN","routing":"CK-only alternative placement routed, combined CA/CK NOT RUN"
+  },
+  "package_delay_ps":"UNKNOWN","include_package":false,
+  "via_convention":"UNKNOWN in TI table. Primary estimate includes traversed layer centers. Also report planar-only spread.",
+  "absolute_flight_limit_ps":"UNKNOWN",
+  "stack":{"id":"JLC06161H-3313 teaching approximation","layers":6,"h_mm":0.0994,"t_mm":0.035,"Dk_assumed":4.2,"via_mm":1.511,"ps_per_mm":{"F.Cu":5.592968,"B.Cu":5.592968},"via_ps_per_mm":6.836,"width_mm":0.102,"Z0_design_ohm":64,"Z_tol_ohm":5,"DQS_design_ohm":128,"GND":["In1.Cu","In4.Cu"],"VDDQ":["In2.Cu","In3.Cu"]}
+}
+
